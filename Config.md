@@ -27,3 +27,17 @@ Example of it changed:
 > activefilters = ["length", "websites"]
 
 You can also add your own filters if you make a script and place it into the filters/ folder. Just add the name of it in the config and it pybot will try to use it.
+
+## Features
+Features in pybot can be enabled or disabled at startup. To disable/enable them simply switch their status from either true or false.
+
+- `pybot --config features.quotes false`
+- `pybot --config features.raffle true`
+- `pybot --config features.linkgrabber false`
+
+## Points
+The point system is a feature but it has more options so I gave it its own section in the config. You can set how many points get added to each user and the interval. The system is currently just based on how long they're in the chat. Here is an example:
+
+- `pybot --config points.enabled true`
+- `pybot --config points.points_to_append 5`
+- `pybot --config points.interval_in_minutes 15`
