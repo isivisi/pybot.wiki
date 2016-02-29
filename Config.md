@@ -26,7 +26,7 @@ Example of it changed:
 >
 > activefilters = ["length", "websites"]
 
-You can also add your own filters if you make a script and place it into the filters/ folder. Just add the name of it in the config and it pybot will try to use it.
+You can also add your own filters if you make a script and place it into the filters/ folder. Just add the name of it in the config and it pybot will try to use it. More detail [here](https://github.com/isivisi/pybot/wiki/Custom-Filters)
 
 ## Features
 Features in pybot can be enabled or disabled at startup. To disable/enable them simply switch their status from either true or false.
