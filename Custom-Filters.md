@@ -2,6 +2,7 @@
 Creating a new filter python script is simple. You get sent in a name and a string of text and you can do anything to it. Your script also inherits all functionality of the `irc` class using `self`. So you can use self.kick(), ban, etc...
 
 ## Script template
+These scripts are stored in the `filters/` folder
 <pre lang="javascript"><code>
 import sys
 
@@ -70,3 +71,31 @@ try:
 except:
 	db[name] = [msg, 1]				# create simple data structure
 </code></pre>
+
+# Enabling your filter script
+To enable your filter go your `pybot.conf` file and modify the [filters] section.
+
+>[filters]
+>
+>activefilters = ["length", "profanity", "repetition", "uppercase", "websites"]
+
+### Example
+If I made a script called `hello.py` and placed it in my `filters/` folder
+
+<pre lang="javascript"><code>
+# hello.py
+import sys
+
+name = sys.argv[0]
+msg = sys.argv[1]
+
+self.msg("Hello " + name + "!")
+</code></pre>
+
+And added it to my config file:
+
+>[filters]
+>
+>activefilters = ["length", "profanity", "repetition", "uppercase", "websites", "hello"]
+
+When I go into my twitch chat with the bot online and type anything it will reply with `hello isivisi!`
