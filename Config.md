@@ -1,0 +1,29 @@
+# Configuring Pybot
+How to configure pybot correctly
+
+## User details
+Pybot needs access to a twitch user account to be able to send messages, kik, ban, and do other things. It does it by using the accounts oauth. You can get your accounts oauth here. Take that accounts name and oauth number and set them up like this:
+
+- `pybot --config bot.name selectedUsername`
+- `pybot --config bot.auth oauth:botauthentication`
+
+Now set the channel you want to moderate:
+
+- `pybot --config twitch.channel channeltomoderate`
+
+# Filters
+By default pybot has all of its filter enabled, you can see them in the `filters/` folder in the main directory. You can set what ones are enabled by changing `filters.activefilters`. by default its `["length", "profanity", "repetition", "uppercase", "websites"]`. As you can see the names of the filters correspond to the scripts in the `filters/` folder but without the `.py` in them.
+
+I don't actually know if you can quickly change this value using --config yet so you can just open the pybot.conf file directly and set those. This is what it looks like in the config:
+
+> [filters]
+>
+> activefilters = ["length", "profanity", "repetition", "uppercase", "websites"]
+
+Example of it changed:
+
+> [filters]
+>
+> activefilters = ["length", "websites"]
+
+You can also add your own filters if you make a script and place it into the filters/ folder. Just add the name of it in the config and it pybot will try to use it.
