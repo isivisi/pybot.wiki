@@ -34,7 +34,7 @@ if REGEX.search(msg) is not None:
 ## Persistent data
 I made a quick global database function that you can use, you can also just make your own if you feel mine is crap. It will create a dictionary for you that you can use
 
-`db = self.accessDb("rep_db")`
+`db = self.accessDb("whatevery_you_call_your_db")`
 
 ### Example
 This is the repetition filter, it needs persistent data to know when to know if the user has been spamming the same message.
