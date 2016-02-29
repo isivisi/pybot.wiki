@@ -2,7 +2,7 @@
 How to configure pybot correctly
 
 ## User details
-Pybot needs access to a twitch user account to be able to send messages, kik, ban, and do other things. It does it by using the accounts oauth. You can get your accounts oauth here. Take that accounts name and oauth number and set them up like this:
+Pybot needs access to a twitch user account to be able to send messages, kik, ban, and do other things. It does it by using the accounts oauth. You can get your accounts oauth [here](http://twitchapps.com/tmi/). Take that accounts name and oauth number and set them up like this:
 
 - `pybot --config bot.name selectedUsername`
 - `pybot --config bot.auth oauth:botauthentication`
