@@ -41,3 +41,9 @@ The point system is a feature but it has more options so I gave it its own secti
 - `pybot --config points.enabled true`
 - `pybot --config points.points_to_append 5`
 - `pybot --config points.interval_in_minutes 15`
+
+### Web interface settings
+Pybot has a web interface that you can access to control the bot. This feature is enabled by default, you can modify its settings like:
+
+- `pybot --config web.enabled true`
+- `pybot --config web.port 8888`
