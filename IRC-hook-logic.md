@@ -1,5 +1,5 @@
 # Pybot irc object
-The irc object contains one of the most important loops in the program. It receives the twitch chat information via sockets and api calls. Any time a message is received the irc object sends it through each filter then through each hook so all features and look through the message.
+The irc object receives the twitch chat information via sockets and api calls. Any time a message is received the irc object sends it through each filter then through each hook so all features can view it.
 
 ## Irc flow chart
 ![flow](http://i.imgur.com/cFQqXXp.png "Flow chart")
