@@ -11,6 +11,10 @@ Now set the channel you want to moderate:
 
 - `pybot --config twitch.channel channeltomoderate`
 
+## Compatibility
+Add anything to the beginning of commands so they dont clash with other bots commands using: (!quote == !anythingquote)
+- `pybot --config compatibility.append_to_commands anything` 
+
 # Filters
 By default pybot has all of its filter enabled, you can see them in the `filters/` folder in the main directory. You can set what ones are enabled by changing `filters.activefilters`. by default its `["length", "profanity", "repetition", "uppercase", "websites"]`. As you can see the names of the filters correspond to the scripts in the `filters/` folder but without the `.py` in them.
 
