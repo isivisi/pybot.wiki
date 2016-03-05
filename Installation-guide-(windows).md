@@ -13,3 +13,4 @@ This page will guide you through how to install pybot and Python 3.5 on windows
 
 ## Running pybot
 - You can now run the `pybot_run.bat` file or type `pybot -run` in the command line when you're in the pybot folder
+- By default the web interface is enabled head to `127.0.0.1:8888` in your browser to view it
