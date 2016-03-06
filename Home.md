@@ -5,13 +5,13 @@
 - [Config setup](https://github.com/isivisi/pybot/wiki/Config)
 
 #### Command Guides
-- !quote
-- !command
-- !permit
-- !linkgrabber
-- !linkban
-- !raffle
-- !leave
+- [!quote](https://github.com/isivisi/pybot/wiki/quote)
+- [!command](https://github.com/isivisi/pybot/wiki/command)
+- [!permit](https://github.com/isivisi/pybot/wiki/permit)
+- [!linkgrabber](https://github.com/isivisi/pybot/wiki/linkgrabber)
+- [!linkban](https://github.com/isivisi/pybot/wiki/linkban)
+- [!raffle](https://github.com/isivisi/pybot/wiki/raffle)
+- [!leave](https://github.com/isivisi/pybot/wiki/leave)
 
 ## Programming Guides
 - [Custom filter scripts](https://github.com/isivisi/pybot/wiki/Custom-Filters)
