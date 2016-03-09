@@ -16,6 +16,8 @@ Add anything to the beginning of commands so they dont clash with other bots com
 - `pybot --config compatibility.append_to_commands anything` 
 
 # Filters
+**You can now toggle filters via the web interface. All filters in the `src/filters` are also visible on the website**
+
 By default pybot has all of its filter enabled, you can see them in the `filters/` folder in the main directory. You can set what ones are enabled by changing `filters.activefilters`. by default its `["length", "profanity", "repetition", "uppercase", "websites"]`. As you can see the names of the filters correspond to the scripts in the `filters/` folder but without the `.py` in them.
 
 I don't actually know if you can quickly change this value using --config yet so you can just open the pybot.conf file directly and set those. This is what it looks like in the config:
