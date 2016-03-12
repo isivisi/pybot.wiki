@@ -1,5 +1,7 @@
 # Configuring Pybot
-How to configure pybot through the command line. The [web interface](https://github.com/isivisi/pybot/pull/17) that is currently being built will also allow you to configure pybot
+How to configure pybot through the command line. 
+
+**You can now modify all these settings through the web interface at: `127.0.0.1:8888`**
 
 ## User details
 Pybot needs access to a twitch user account to be able to send messages, kick, ban, and do other things. It does it by using the accounts oauth. You can get your accounts oauth [here](http://twitchapps.com/tmi/). Take that accounts name and oauth number and set them up like this:
