@@ -1,7 +1,7 @@
 # Welcome to the pybot wiki!
 
 ## User Guides
-- [Windows install guide](https://github.com/isivisi/pybot/wiki/Installation-guide-(windows))
+- [Install guide](https://github.com/isivisi/pybot/wiki/Installation-guide-(windows-mac-linux))
 - [Config setup](https://github.com/isivisi/pybot/wiki/Config)
 
 #### Command Guides
