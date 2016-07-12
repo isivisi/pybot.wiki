@@ -8,7 +8,7 @@ This page will guide you through how to install pybot and Python 3.5 on windows
 - Python should now be installed on your system
 
 ## Pybot
-- go into the pybot folder and run the `setup_win.bat` file. It will go ahead and install any missing python dependencies for you.
+- download via pip `pip install twitch-pybot`
 - Setup your config file, you can see how to set it up [here](https://github.com/isivisi/pybot/wiki/Config)
 
 ## Running pybot
