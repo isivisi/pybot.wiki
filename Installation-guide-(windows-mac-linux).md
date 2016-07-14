@@ -1,5 +1,5 @@
 # Installing pybot
-This page will guide you through how to install pybot and Python 3.5 on windows
+This page will guide you through how to install pybot and Python 3.5
 
 ## Python (Windows)
 - Pybot runs on python 3.5 so you need to install it. You can get it [here](https://www.python.org/downloads/release/python-351/). Download the 32 or 64 bit version.
